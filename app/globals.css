@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --domonp-navy: #0f3864;
+  --domonp-deep: #09223e;
+  --domonp-teal: #14b8a6;
+  --domonp-teal-hover: #0d9488;
+  --domonp-mint: #a7d8d1;
+  --domonp-light: #ebf1f5;
+  --domonp-charcoal: #2d3748;
+}
+
+body {
+  background-color: var(--domonp-light);
+  color: var(--domonp-charcoal);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.domonp-hero {
+  background: radial-gradient(circle at 20% 20%, rgba(20, 184, 166, 0.22) 0%, transparent 48%),
+    linear-gradient(135deg, #09223e 0%, #0f3864 55%, #0c4a6e 100%);
+}
+
+.domonp-grid-section {
+  position: relative;
+  background: linear-gradient(180deg, #09223e 0%, #0f3864 55%, #09223e 100%);
+}
+
+.domonp-grid-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(235, 241, 245, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(235, 241, 245, 0.04) 1px, transparent 1px);
+  background-size: 42px 42px;
+  pointer-events: none;
+}
+
+.domonp-light-band {
+  position: relative;
+  background:
+    radial-gradient(600px circle at 80% 15%, rgba(20, 184, 166, 0.12), transparent 60%),
+    linear-gradient(135deg, #e2eef2 0%, #f5f9fa 50%, #dfeaf2 100%);
+}
+
+.domonp-light-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(15, 56, 100, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 56, 100, 0.035) 1px, transparent 1px);
+  background-size: 36px 36px;
+  pointer-events: none;
+}

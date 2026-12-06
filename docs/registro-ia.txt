@@ -1,0 +1,22 @@
+REGISTRO DE USO DE IA COMO APOYO — PROYECTO DOMONP (GRUPO 07)
+================================================================
+
+1. Revisión de coherencia en historias de usuario y criterios
+- Herramienta: Claude
+- Uso de apoyo: Revisión de redacción y formato Dado/Cuando/Entonces sobre las historias HU-001 a HU-010 diseñadas por el equipo.
+- Validación: Verificación integral del backlog y carga manual en GitHub Projects.
+
+2. Depuración de código y casos de prueba límite (Next.js + node:test)
+- Herramienta: Gemini
+- Uso de apoyo: Depuración puntual de sintaxis en React/Next.js y sugerencia de valores frontera para validar lib/dosis.mjs.
+- Validación: Ejecución local y aprobación de las 7 pruebas unitarias en tests/dosis.test.mjs.
+
+3. Ajustes visuales responsivos y revisión gráfica de diagramas UML
+- Herramienta: Gemini
+- Uso de apoyo: Apoyo en clases responsivas de Tailwind CSS y ajuste de formato de diagramas UML.
+- Validación: Comprobación visual directa en navegador y exportación de los 5 diagramas en docs/diagramas/.
+
+4. Revisión ortográfica y de estilo del informe
+- Herramienta: Claude y Gemini
+- Uso de apoyo: Corrección ortográfica, puntuación y homogeneidad académica sobre el documento redactado por el equipo.
+- Validación: Lectura y revisión final por los integrantes del Grupo 07.
