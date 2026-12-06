@@ -1,22 +1,45 @@
-REGISTRO DE USO DE IA COMO APOYO — PROYECTO DOMONP (GRUPO 07)
-================================================================
+REGISTRO DE USO DE INTELIGENCIA ARTIFICIAL — PROYECTO DOMONP (GRUPO 07)
+=========================================================================
 
-1. Revisión de coherencia en historias de usuario y criterios
-- Herramienta: Claude
-- Uso de apoyo: Revisión de redacción y formato Dado/Cuando/Entonces sobre las historias HU-001 a HU-010 diseñadas por el equipo.
-- Validación: Verificación integral del backlog y carga manual en GitHub Projects.
+ID: P-01
+Fecha: 05/12/2026
+Herramienta: Claude
+Qué se pidió: Planificar el avance del proyecto por días y bloques de trabajo; redactar borradores iniciales de requisitos (RF/RNF), historias de usuario (HU-001 a HU-010), criterios Dado/Cuando/Entonces, casos de uso y diagramas iniciales.
+Qué se obtuvo: Plan de trabajo estructurado, listado de 10 historias sincronizadas con sus criterios de aceptación y borradores iniciales del documento.
+Cómo se verificó: Revisión crítica frente al alcance real del proyecto, ajuste de prioridades y carga manual de las 10 tarjetas en GitHub Projects.
 
-2. Depuración de código y casos de prueba límite (Next.js + node:test)
-- Herramienta: Gemini
-- Uso de apoyo: Depuración puntual de sintaxis en React/Next.js y sugerencia de valores frontera para validar lib/dosis.mjs.
-- Validación: Ejecución local y aprobación de las 7 pruebas unitarias en tests/dosis.test.mjs.
+-------------------------------------------------------------------------
 
-3. Ajustes visuales responsivos y revisión gráfica de diagramas UML
-- Herramienta: Gemini
-- Uso de apoyo: Apoyo en clases responsivas de Tailwind CSS y ajuste de formato de diagramas UML.
-- Validación: Comprobación visual directa en navegador y exportación de los 5 diagramas en docs/diagramas/.
+ID: P-02
+Fecha: 05/12/2026
+Herramienta: Claude
+Qué se pidió: Corregir ortografía, mejorar la redacción formal de secciones del informe y apoyar en la definición inicial de módulos del programa.
+Qué se obtuvo: Textos académicos corregidos y sugerencias de estructura para el informe de avance.
+Cómo se verificó: Lectura integral en Word confirmando fidelidad técnica y cumplimiento del formato UNEG/APA.
 
-4. Revisión ortográfica y de estilo del informe
-- Herramienta: Claude y Gemini
-- Uso de apoyo: Corrección ortográfica, puntuación y homogeneidad académica sobre el documento redactado por el equipo.
-- Validación: Lectura y revisión final por los integrantes del Grupo 07.
+-------------------------------------------------------------------------
+
+ID: P-03
+Fecha: 05/12/2026
+Herramienta: Gemini
+Qué se pidió: Organizar la estructura limpia de Proyecto-Mezclas, crear BD.sql (3FN), generar y depurar el prototipo en Next.js (lib/dosis.mjs, app/prescripcion/page.js, app/page.js, components/Navbar.js) y las pruebas en tests/dosis.test.mjs.
+Qué se obtuvo: Estructura de código operativa, esquema relacional inicial en PostgreSQL y suite de 7 pruebas unitarias automatizadas.
+Cómo se verificó: Ejecución local de npm run dev y npm run build, prueba interactiva en navegador (/prescripcion), corrida de node --test (7/7 aprobadas) y toma de capturas.
+
+-------------------------------------------------------------------------
+
+ID: P-04
+Fecha: 05/12/2026
+Herramienta: Gemini
+Qué se pidió: Digitalizar de forma virtual en formato vectorial los 5 diagramas UML definidos por el grupo y adaptar la interfaz web con los logotipos de DOMONP.
+Qué se obtuvo: Los 5 diagramas UML listos para exportar a PNG e interfaz estilizada con paleta clínica (#0F3864 y #14B8A6).
+Cómo se verificó: Inspección visual de cada diagrama, exportación manual a PNG en docs/diagramas/, revisión en navegador y actualización de evidencias en el informe.
+
+-------------------------------------------------------------------------
+
+ID: P-05
+Fecha: 05/12/2026
+Herramienta: Gemini
+Qué se pidió: Explicar los conceptos teóricos aplicados (funciones puras, pruebas unitarias y valores frontera, 3FN, UML, Scrum y XP) y estructurar el guion de estudio para la defensa oral.
+Qué se obtuvo: Guía de estudio y defensa en Word/PDF con mapa de archivos y casos de prueba en vivo.
+Cómo se verificó: Lectura directa del código fuente y práctica de los casos adicionales para demostración.
